@@ -60,9 +60,10 @@ The boards showed up from JLCPCB and they look great.
 
 Also in [BOM.csv](BOM.csv).
 
-| Category | Item Name | Description | Delivery (estimated) | Vendor | Quantity | Total Price (USD) |
-|---|---|---|---:|---|---:|---:|
-| PCB | DevRuler | The coolest Ruler OAT | $9.92 | JLCPCB | 5 | $28.32 |
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+|---|---:|---|---:|---:|---|
+| DevRuler PCB | 5 | jlcpcb | $5.66 | $28.32 | https://jlcpcb.com/ |
+| Estimated total shipping | 1 | jlcpcb | | $9.92 | |
 
 ## Tech Stack
 

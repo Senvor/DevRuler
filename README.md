@@ -62,7 +62,7 @@ Also in [BOM.csv](BOM.csv).
 
 | Item | Qty | Supplier | Cost/item | Total Cost | Link |
 |---|---:|---|---:|---:|---|
-| DevRuler PCB | 5 | jlcpcb | $5.66 | $28.32 | https://jlcpcb.com/ |
+| DevRuler PCB | 5 | jlcpcb | $5.664 | $28.32 | https://jlcpcb.com/ |
 | Estimated total shipping | 1 | jlcpcb | | $9.92 | |
 
 ## Tech Stack
@@ -77,7 +77,9 @@ DevRuler/
 ├── pcb/              # KiCad project, schematic and PCB
 ├── output files/     # fabrication outputs (DevRuler.zip)
 ├── assets/           # README images
-└── BOM.csv           # bill of materials
+├── BOM.csv           # bill of materials
+├── journal.md        # build journal
+└── LICENSE
 ```
 
 ## License

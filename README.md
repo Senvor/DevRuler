@@ -84,6 +84,13 @@ DevRuler/
 └── LICENSE
 ```
 
+## What I Learned
+
+- Designing a PCB from scratch in KiCad
+- Using silkscreen for text, scales and graphics, so the board itself is the design
+- Getting a board ready for JLCPCB: Gerbers, the board outline, and checking everything before ordering
+- Taking a project through a Hack Club program, from an idea to a board in my hand
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE). You're free to use, modify, and share it, as long as the original copyright notice is kept.

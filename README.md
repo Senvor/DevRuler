@@ -10,7 +10,7 @@ A ruler made out of a circuit board, with hardware footprints, everyday commands
 
 **[Website](https://senvor.dev/projects/devruler/)**
 
-<img src="assets/render-front.png" alt="DevRuler 3D render, front" width="800" />
+<a href="https://senvor.dev/projects/devruler/"><img src="assets/render-front.png" alt="DevRuler 3D render, front" width="800" /></a>
 <img src="assets/render-back.png" alt="DevRuler 3D render, back" width="800" />
 
 </div>
@@ -19,12 +19,9 @@ A ruler made out of a circuit board, with hardware footprints, everyday commands
 
 ## What is it?
 
-It's an everyday-use ruler designed specifically for developers. I packed it with some cool stuff:
+It's an everyday-use Ruler designed specifically for developers, made out of a real Circuit Board. It has no electronics on it. The whole design is printed on the board itself, so the PCB is the ruler.
 
-- **Hardware footprints** for quick sizing and idk, all the footprints are random.
-- **Daily use commands** for the moments when your brain completely blanks on basic commands.
-- **Basic SI unit conversions** so you never have to Google them again.
-- **Sweet branding** from [Hack Club](https://hackclub.com/) and their awesome hardware program, [Forge](https://forge.hackclub.com/)!
+I packed it with some cool stuff for when you're at your desk building things, like hardware footprints, commands and unit conversions.
 
 ## Why I Built It
 
@@ -32,33 +29,34 @@ I have always loved watching hardware videos on YouTube, and one day I found a v
 
 I started searching for a good Hack Club program to make it in, and after a while I found Forge, a really cool hardware-only HC program, and started working on my project.
 
-## The PCB Design
+## Features
 
-I designed the entire board from scratch using **KiCad**.
+- **Hardware footprints** for quick sizing. Honestly, idk, all the footprints are random.
+- **Daily use commands** for the moments when your brain completely blanks on basic commands.
+- **Basic SI unit conversions** so you never have to Google them again.
+- **Sweet branding** from [Hack Club](https://hackclub.com/) and their awesome hardware program, [Forge](https://forge.hackclub.com/)!
 
 <div align="center">
   <img src="assets/PCB.png" alt="PCB design in KiCad" width="700" />
   <br/>
-  <i>A look at the raw KiCad layout.</i>
+  <i>The PCB Design: a look at the raw KiCad layout. I designed the entire board from scratch.</i>
 </div>
-
-## Fabrication (JLCPCB)
-
-Here's the final manufacturing quote and preview from JLCPCB before it became reality:
 
 <div align="center">
   <img width="800" alt="JLCPCB quote" src="https://github.com/user-attachments/assets/8a448917-cd71-45b3-ac50-17768dd789c3" />
+  <br/>
+  <i>The final manufacturing quote and preview from JLCPCB, before it became reality.</i>
 </div>
 
-## It Arrived!
-
-The boards showed up from JLCPCB and they look great.
+It Arrived! The boards showed up from JLCPCB and they look great.
 
 | Front | Back |
 |:---:|:---:|
 | <img src="assets/final-front.jpg" alt="Front of DevRuler" width="350" /> | <img src="assets/final-back.jpg" alt="Back of DevRuler" width="350" /> |
 
-## Bill Of Materials
+## Getting Started
+
+### Bill Of Materials
 
 Also in [BOM.csv](BOM.csv).
 
@@ -66,6 +64,30 @@ Also in [BOM.csv](BOM.csv).
 |---|---:|---|---:|---:|---|
 | DevRuler PCB | 5 | jlcpcb | $5.664 | $28.32 | https://jlcpcb.com/ |
 | Estimated total shipping | 1 | jlcpcb | | $9.92 | |
+
+There's nothing to solder and nothing to flash. The board is the whole thing.
+
+### Getting the files
+
+```
+git clone https://github.com/Senvor/DevRuler.git
+cd DevRuler
+```
+
+- To open or edit the design, you need [KiCad](https://www.kicad.org/) 10. Open `pcb/DevRuler.kicad_pro`.
+- The ready-to-order Gerbers and drill files are in `output files/DevRuler.zip`.
+
+### Fabrication (JLCPCB)
+
+1. Go to [JLCPCB](https://jlcpcb.com/) and upload `output files/DevRuler.zip`.
+2. Check the board preview, then pick your quantity (I ordered 5).
+3. Place the order and wait for your rulers to show up.
+
+## Help
+
+- KiCad won't open the project? It was made in KiCad 10, so older versions may not read it. Update KiCad.
+- Changed the design? Export new Gerbers and drill files from KiCad and zip them before uploading, the old zip won't have your changes.
+- JLCPCB preview looks wrong? Check the board outline (Edge.Cuts) before ordering.
 
 ## Tech Stack
 
@@ -76,11 +98,15 @@ Also in [BOM.csv](BOM.csv).
 
 ```
 DevRuler/
-├── pcb/              # KiCad project, schematic and PCB
-├── output files/     # fabrication outputs (DevRuler.zip)
-├── assets/           # README images
-├── BOM.csv           # bill of materials
-├── journal.md        # build journal
+├── pcb/
+│   ├── DevRuler.kicad_pro   # KiCad project
+│   ├── DevRuler.kicad_sch   # schematic
+│   └── DevRuler.kicad_pcb   # the board layout
+├── output files/
+│   └── DevRuler.zip         # Gerbers and drill files for JLCPCB
+├── assets/                  # README images
+├── BOM.csv                  # bill of materials
+├── journal.md               # build journal
 └── LICENSE
 ```
 
@@ -90,6 +116,10 @@ DevRuler/
 - Using silkscreen for text, scales and graphics, so the board itself is the design
 - Getting a board ready for JLCPCB: Gerbers, the board outline, and checking everything before ordering
 - Taking a project through a Hack Club program, from an idea to a board in my hand
+
+## AI Usage
+
+<!-- TODO: one or two lines on how you used AI here -->
 
 ## License
 

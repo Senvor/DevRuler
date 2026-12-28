@@ -19,44 +19,42 @@ A ruler made out of a circuit board, with hardware footprints, everyday commands
 
 ## What is it?
 
-It's an everyday-use Ruler designed specifically for developers, made out of a real Circuit Board. It has no electronics on it. The whole design is printed on the board itself, so the PCB is the ruler.
+It's an everyday ruler for developers, made out of a real circuit board. It has no electronics on it. The whole design is printed on the board itself, so the PCB is the ruler.
 
-I packed it with some cool stuff for when you're at your desk building things, like hardware footprints, commands and unit conversions.
+I packed it with stuff that's handy when you're at your desk building things: hardware footprints, commands and unit conversions.
 
 ## Why I Built It
 
 I have always loved watching hardware videos on YouTube, and one day I found a video showcasing a PCB ruler. I was instantly obsessed with the idea and decided to make my own custom PCB ruler.
 
-I started searching for a good Hack Club program to make it in, and after a while I found Forge, a really cool hardware-only HC program, and started working on my project.
+I looked for a good Hack Club program to make it in, found Forge, a hardware-only Hack Club program, and started working on it there.
 
 ## Features
 
-- **Hardware footprints** for quick sizing. Honestly, idk, all the footprints are random.
-- **Daily use commands** for the moments when your brain completely blanks on basic commands.
+- **Hardware footprints** for quick sizing. Honestly, I just picked a random mix of them.
+- **Everyday commands** for the moments when your brain completely blanks on basic commands.
 - **Basic SI unit conversions** so you never have to Google them again.
 - **Sweet branding** from [Hack Club](https://hackclub.com/) and their awesome hardware program, [Forge](https://forge.hackclub.com/)!
 
 <div align="center">
   <img src="assets/PCB.png" alt="PCB design in KiCad" width="700" />
   <br/>
-  <i>The PCB Design: a look at the raw KiCad layout. I designed the entire board from scratch.</i>
+  <i>The raw KiCad layout. I designed the whole board from scratch.</i>
 </div>
 
 <div align="center">
   <img width="800" alt="JLCPCB quote" src="https://github.com/user-attachments/assets/8a448917-cd71-45b3-ac50-17768dd789c3" />
   <br/>
-  <i>The final manufacturing quote and preview from JLCPCB, before it became reality.</i>
+  <i>The manufacturing quote and preview from JLCPCB.</i>
 </div>
 
-It Arrived! The boards showed up from JLCPCB and they look great.
+It arrived! The boards showed up from JLCPCB and they look great.
 
 | Front | Back |
 |:---:|:---:|
 | <img src="assets/final-front.jpg" alt="Front of DevRuler" width="350" /> | <img src="assets/final-back.jpg" alt="Back of DevRuler" width="350" /> |
 
-## Getting Started
-
-### Bill Of Materials
+## Bill of Materials
 
 Also in [BOM.csv](BOM.csv).
 
@@ -66,6 +64,8 @@ Also in [BOM.csv](BOM.csv).
 | Estimated total shipping | 1 | jlcpcb | | $9.92 | |
 
 There's nothing to solder and nothing to flash. The board is the whole thing.
+
+## Getting Started
 
 ### Getting the files
 
@@ -109,6 +109,10 @@ DevRuler/
 ├── journal.md               # build journal
 └── LICENSE
 ```
+
+## Build Journal
+
+Every session, with timelapses and screenshots, is in [journal.md](journal.md).
 
 ## What I Learned
 
